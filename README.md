@@ -14,14 +14,15 @@ Aplicación Android que recomienda actividades deportivas basadas en el pronóst
 
 ### 1. Obtener API Key de OpenWeatherMap
 
-1. Visita [OpenWeatherMap](https://openweathermap.org/api)
+1. Visita https://openweathermap.org/api
 2. Crea una cuenta gratuita
 3. Obtén tu API Key desde el dashboard
 4. Abre el archivo `app/src/main/java/com/example/deportes/data/api/ApiClient.kt`
 5. Reemplaza `YOUR_API_KEY_HERE` con tu API key:
 
 ```kotlin
-const val API_KEY = "tu_api_key_aqui"
+const val API_KEY = "b5d11386c53416595f640dfa8de15744"
+
 ```
 
 ### 2. Cambiar la ciudad (Opcional)
@@ -29,7 +30,7 @@ const val API_KEY = "tu_api_key_aqui"
 Por defecto, la app usa "Madrid". Para cambiar la ciudad, modifica el valor en `SportsViewModel.kt`:
 
 ```kotlin
-val city: String = "TuCiudad"
+val city: String = "Pasto"
 ```
 
 ## Deportes Soportados
@@ -64,3 +65,6 @@ Si no configuras la API key, la aplicación mostrará datos de ejemplo para que 
 - Android 7.0 (API 24) o superior
 - Conexión a Internet
 
+=======
+# CEIE_Android-
+>>>>>>> 5e9ea2aca1ffc94e42fc20edab6287e1b746428f
