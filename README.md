@@ -21,7 +21,7 @@ Aplicación Android que recomienda actividades deportivas basadas en el pronóst
 5. Reemplaza `YOUR_API_KEY_HERE` con tu API key:
 
 ```kotlin
-const val API_KEY = "b5d11386c53416595f640dfa8de15744"
+const val API_KEY = "68cfdf9cbbc6fa4d1cc95c4ab6f23514"
 
 ```
 
